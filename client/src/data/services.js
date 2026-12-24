@@ -1,26 +1,50 @@
 export const services = [
   {
-    id: 'desarrollo-web',
-    title: 'Desarrollo Web a Medida',
+    id: 'sistemas-web',
+    title: 'Sistemas web a medida',
     description:
-      'Diseño, creación y despliegue de plataformas web completas para gestión administrativa de negocios, con arquitecturas sólidas y de alto rendimiento (React, Node.js, Next.js, PHP/CodeIgniter, PostgreSQL, entre otros).',
+      'Sistemas para manejar tu negocio desde el navegador, hechos según cómo trabajas tú. Por ejemplo, uno para restaurantes con mesas, pedidos, cocina y caja.',
   },
   {
-    id: 'sistemas-gestion',
-    title: 'Sistemas de Gestión e Inventario',
+    id: 'ventas-inventario',
+    title: 'Punto de venta e inventario',
     description:
-      'Sistemas de control de stock, ventas y caja, y plataformas de reservas para negocios (spas, barberías y comercios), construidos con React, Node.js, Express, Prisma y Next.js.',
+      'Caja, productos, stock, clientes y reportes. Cada venta descuenta el stock sola y puedes ver qué te falta reponer.',
   },
   {
-    id: 'pasarelas-pago',
-    title: 'Integración de Pasarelas de Pago',
+    id: 'reservas',
+    title: 'Reservas y agendas online',
     description:
-      'Creación e implementación de APIs personalizadas para conectar sistemas internos con terminales POS (Mercado Pago, Transbank, Getnet), logrando procesamiento instantáneo de cobros y optimizando el flujo transaccional.',
+      'Tus clientes eligen servicio, día y hora desde un link, y tú ves la agenda ordenada en el celular. Sirve para barberías, salones, spas y otros servicios.',
   },
   {
     id: 'apps-moviles',
-    title: 'Desarrollo de Apps Móviles',
+    title: 'Apps móviles',
     description:
-      'Construcción de aplicaciones nativas multiplataforma (iOS y Android) con React Native, Expo y React Navigation, orientadas a ventas y gestión de negocio.',
+      'Apps para el celular con React Native. He hecho una que imprime etiquetas por Bluetooth y otra para encontrar locales y promociones cercanas.',
+  },
+  {
+    id: 'maquinas-pago',
+    title: 'Conexión con máquinas de pago',
+    description:
+      'Conecto tu sistema de ventas con máquinas de Mercado Pago, Transbank o Getnet, para que el monto llegue directo y nadie tenga que digitarlo.',
+  },
+  {
+    id: 'escritorio',
+    title: 'Programas de escritorio',
+    description:
+      'Programas para Windows que funcionan también en equipos antiguos, desde Windows 7, con lector de código de barras y atajos de teclado.',
+  },
+  {
+    id: 'paginas-web',
+    title: 'Páginas web para negocios',
+    description:
+      'Una página para mostrar lo que vendes, con tu horario, tu ubicación y un botón para que te escriban por WhatsApp.',
+  },
+  {
+    id: 'automatizaciones',
+    title: 'Automatizaciones y APIs',
+    description:
+      'Tareas repetitivas que se hacen solas: buscar datos en sitios web, enviar avisos por correo o conectar sistemas que hoy no se hablan.',
   },
 ]

@@ -2,16 +2,25 @@ export default function Hero() {
   return (
     <section id="inicio" className="mx-auto max-w-5xl px-6 py-24 text-center">
       <p className="text-sm font-medium text-indigo-600 dark:text-indigo-400">
-        Desarrollador de Software y Analista Programador
+        Desarrollador de Software · Talca, Chile
       </p>
       <h1 className="mt-3 text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl dark:text-white">
         Hola, soy Govanni Fuentes
       </h1>
       <p className="mx-auto mt-4 max-w-2xl text-lg text-slate-600 dark:text-slate-300">
-        Desarrollador full-stack con experiencia en el ciclo completo de
-        diseño, creación y despliegue de aplicaciones web, móviles y
-        soluciones de escritorio. Trabajo con PHP, JavaScript, React,
-        Node.js, React Native y Python.
+        Soy desarrollador full-stack y analista programador, con experiencia
+        en el desarrollo de sistemas web, aplicaciones móviles y programas de
+        escritorio para empresas y negocios locales.
+      </p>
+      <p className="mx-auto mt-4 max-w-2xl text-slate-600 dark:text-slate-300">
+        He desarrollado puntos de venta, control de inventario, plataformas de
+        reservas, sistemas para restaurantes e integraciones con máquinas de
+        pago como Transbank, Getnet y Mercado Pago. Participo en todo el
+        proceso, desde entender lo que el negocio necesita hasta dejar el
+        sistema funcionando.
+      </p>
+      <p className="mx-auto mt-4 max-w-2xl text-sm text-slate-500 dark:text-slate-400">
+        Trabajo principalmente con React, Node.js, PHP, Python y React Native.
       </p>
       <div className="mt-8 flex justify-center gap-4">
         <a

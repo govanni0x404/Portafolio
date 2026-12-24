@@ -29,17 +29,23 @@ const skills = [
   'PHP',
   'Python',
   'Java',
-  'SQL (MySQL, PostgreSQL)',
+  'C# (.NET, WinForms)',
+  'SQL (MySQL, PostgreSQL, Firebird, SQLite)',
   'React',
   'React Native (Expo, React Navigation)',
   'Next.js',
   'HTML5',
   'CSS3',
   'Bootstrap',
+  'Tailwind CSS',
   'Node.js',
   'Express',
   'Prisma',
   'CodeIgniter',
+  'Laravel',
+  'Supabase',
+  'Redis',
+  'Docker',
   'Git (línea de comandos)',
   'GitHub',
   'Ubuntu Server e infraestructura local de TI',
@@ -55,11 +61,16 @@ export default function About() {
     <section id="sobre-mi" className="mx-auto max-w-5xl px-6 py-20">
       <h2 className="text-2xl font-bold text-slate-900 dark:text-white">Sobre mí</h2>
       <p className="mt-4 max-w-2xl text-slate-600 dark:text-slate-300">
-        Soy desarrollador full-stack y participo en todo el proceso: diseño,
-        desarrollo y despliegue de aplicaciones web, móviles y de escritorio.
-        Empecé trabajando con PHP y Python, y con el tiempo fui sumando
-        React, Node.js y Next.js. Me enfoco en resolver problemas reales y
-        automatizar procesos que le ahorran tiempo al negocio.
+        Soy Técnico Superior Analista Programador. Comencé mi carrera
+        desarrollando un sistema de control de asistencia en PHP y actualmente
+        trabajo en Data Maule, donde desarrollo sistemas web, aplicaciones
+        móviles e integraciones con máquinas de pago.
+      </p>
+      <p className="mt-4 max-w-2xl text-slate-600 dark:text-slate-300">
+        También desarrollo proyectos propios orientados a comercios, barberías
+        y restaurantes. En ellos he trabajado con tecnologías como Laravel,
+        Next.js y C#, y me han permitido conocer de cerca las necesidades de
+        distintos tipos de negocio.
       </p>
       <p className="mt-2 text-sm text-slate-500 dark:text-slate-400">📍 Talca, Chile</p>
 
