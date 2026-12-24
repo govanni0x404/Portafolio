@@ -3,7 +3,7 @@ export const projects = [
     id: 'integracion-maquinas-pos',
     title: 'Integración Máquinas POS',
     description:
-      'Sistema en Python que conecta un punto de venta con las máquinas de pago (Mercado Pago, Transbank, Getnet): al cobrar, envía el monto directo a la máquina para asi no digitarlo el monto a mano.',
+      'Sistema en Python que conecta un punto de venta con las máquinas de pago (Mercado Pago, Transbank, Getnet): al cobrar, envía el monto directo a la máquina para así no digitar el monto a mano.',
     tags: ['Python', 'APIFlask', 'Mercado Pago', 'Transbank', 'Getnet'],
     link: '',
     repo: 'https://github.com/govanni0x404/Integracion_Maquinas_Pos',
@@ -15,7 +15,7 @@ export const projects = [
     id: 'label-app',
     title: 'LabelApp',
     description:
-      'App móvil que usa la conexion Bluetooth de una impresora térmica portátil para imprimir etiquetas y tickets, con diferentes atributos, ademas de contart con código QR, todo desde el celular.',
+      'App móvil que usa la conexión Bluetooth de una impresora térmica portátil para imprimir etiquetas y tickets, con diferentes atributos, además de contar con código QR, todo desde el celular.',
     tags: ['React Native', 'Bluetooth'],
     link: '',
     repo: 'https://github.com/govanni0x404/LabelApp',
@@ -24,7 +24,7 @@ export const projects = [
     id: 'api-patentes',
     title: 'API Patentes',
     description:
-      'API desarrollada en Python, la cual recibe la patente de un vehículo y entrega los datos de dicha patente (marca, modelo, año), todoo obtenido automáticamente desde sitios públicos.',
+      'API desarrollada en Python, la cual recibe la patente de un vehículo y entrega los datos de dicha patente (marca, modelo, año), todo obtenido automáticamente desde sitios públicos.',
     tags: ['Python', 'Web Scraping', 'API'],
     link: '',
     repo: 'https://github.com/govanni0x404/Api_Patentes',
@@ -36,7 +36,7 @@ export const projects = [
     id: 'sistema-inventario',
     title: 'Sistema de Inventario y Ventas (POS)',
     description:
-      'Sistema de administracion para tiendas: control de stock, clientes y proveedores, con caja de ventas integrada, que ayuda con el descuento de inventario automáticamente en cada venta.',
+      'Sistema de administración para tiendas: control de stock, clientes y proveedores, con caja de ventas integrada, que ayuda con el descuento de inventario automáticamente en cada venta.',
     tags: ['React', 'Node.js', 'Express', 'Prisma', 'PostgreSQL'],
     link: '',
     repo: 'https://github.com/govanni0x404/Sistema-Inventario',
@@ -51,7 +51,7 @@ export const projects = [
     id: 'data-shopy',
     title: 'DataShopy',
     description:
-      'App móvil que funciona como directorio de comercios: Ofrece y muestra locales cercanos, ademas de sus promociones vigentes, para econtrar mejores ofertas sin recorrer muchas tiendas.',
+      'App móvil que funciona como directorio de comercios: ofrece y muestra locales cercanos, además de sus promociones vigentes, para encontrar mejores ofertas sin recorrer muchas tiendas.',
     tags: ['React Native'],
     link: '',
     repo: 'https://github.com/govanni0x404/DataShopy',
@@ -61,7 +61,7 @@ export const projects = [
     id: 'sistema-reservas',
     title: 'Sistema de Reservas (Smart Booking)',
     description:
-      'Plataforma de reservas de horas para distintos negocios de servicios (barberías, spas, salones, etc): El usuario cliente selecciona servicio y trabajador. El sistema calcula en tiempo real los horarios y disponibilidad para evitar choques o reservas duplicadas. Clientes, trabajadores y dueños disponen de vistas personalizadas, para la mejor administracion.',
+      'Plataforma de reservas de horas para distintos negocios de servicios (barberías, spas, salones, etc.): el usuario cliente selecciona servicio y trabajador. El sistema calcula en tiempo real los horarios y disponibilidad para evitar choques o reservas duplicadas. Clientes, trabajadores y dueños disponen de vistas personalizadas, para la mejor administración.',
     tags: ['Next.js', 'TypeScript', 'Prisma', 'PostgreSQL'],
     link: '',
     repo: 'https://github.com/govanni0x404/Sistema-Reserva',
@@ -76,7 +76,7 @@ export const projects = [
     id: 'job-notifier',
     title: 'Job Notifier',
     description:
-      'Bot ejecutado automáticamente cada dia, busca y analisa ofertas de empleo mediante una API, compara dichas ofertas con perfil del usuario y notifica por correo únicamente las que coinciden con el perfil del usuario, sin duplicar avisos ya entregados o analisados.',
+      'Bot ejecutado automáticamente cada día, busca y analiza ofertas de empleo mediante una API, compara dichas ofertas con el perfil del usuario y notifica por correo únicamente las que coinciden con el perfil del usuario, sin duplicar avisos ya entregados o analizados.',
     tags: ['Node.js', 'GitHub Actions', 'Resend', 'JSearch API'],
     link: '',
     repo: 'https://github.com/govanni0x404/job-notifier',

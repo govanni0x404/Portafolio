@@ -5,5 +5,10 @@ export function notFound(req, res) {
 export function errorHandler(err, req, res, next) {
   console.error(err)
   const status = err.status || 500
-  res.status(status).json({ message: err.message || 'Error interno del servidor' })
+  // The details stay in the server log; visitors only get a generic message.
+  const message =
+    status >= 500
+      ? 'No se pudo enviar el mensaje. Intenta de nuevo más tarde.'
+      : 'Solicitud inválida.'
+  res.status(status).json({ message })
 }

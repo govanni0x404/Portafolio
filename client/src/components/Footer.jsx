@@ -1,3 +1,5 @@
+import { version } from '../../package.json'
+
 const links = [
   { label: 'govaniyoel@gmail.com', href: 'mailto:govaniyoel@gmail.com' },
   { label: '+56 9 4706 3908', href: 'tel:+56947063908' },
@@ -26,6 +28,9 @@ export default function Footer() {
         ))}
       </ul>
       <p className="mt-4">© {new Date().getFullYear()} Govanni Fuentes Rosales.</p>
+      <span className="pointer-events-none fixed right-3 bottom-2 z-40 rounded bg-white/80 px-1.5 py-0.5 text-xs dark:bg-slate-950/80">
+        v{version}
+      </span>
     </footer>
   )
 }
