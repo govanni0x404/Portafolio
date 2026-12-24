@@ -6,16 +6,15 @@ import { notFound, errorHandler } from './middleware/errorHandler.js'
 
 const app = express()
 
+// Render puts 3 proxies in front of the app (measured in production), so the
+// visitor's IP is the 3rd X-Forwarded-For entry from the right. Never use
+// `true`: it would let anyone fake their IP and skip the contact limiter.
+app.set('trust proxy', 3)
+
 app.use(cors({ origin: env.origin }))
 app.use(express.json())
 
-app.get('/api/health', (req, res) => {
-  // TEMPORAL: medir cuantos proxies hay delante en Render.
-  if (req.get('x-prueba-proxies') === '1') {
-    return res.json({ xff: req.get('x-forwarded-for'), socket: req.socket.remoteAddress })
-  }
-  res.json({ status: 'ok' })
-})
+app.get('/api/health', (req, res) => res.json({ status: 'ok' }))
 app.use('/api/contact', contactRoutes)
 
 app.use(notFound)
