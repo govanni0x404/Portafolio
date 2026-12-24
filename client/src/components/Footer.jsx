@@ -1,7 +1,7 @@
 import { version } from '../../package.json'
 
 const links = [
-  { label: 'govaniyoel@gmail.com', href: 'mailto:govaniyoel@gmail.com' },
+  { label: 'govanifuentesrr@gmail.com', href: 'mailto:govanifuentesrr@gmail.com' },
   { label: '+56 9 4706 3908', href: 'tel:+56947063908' },
   { label: 'GitHub', href: 'https://github.com/govanni0x404' },
 ]
