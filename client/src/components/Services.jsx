@@ -5,7 +5,7 @@ export default function Services() {
     <section id="servicios" className="bg-slate-50 dark:bg-slate-900/40">
       <div className="mx-auto max-w-5xl px-6 py-20">
         <h2 className="text-2xl font-bold text-slate-900 dark:text-white">Servicios</h2>
-        <div className="mt-8 grid gap-6 sm:grid-cols-3">
+        <div className="mt-8 grid gap-6 sm:grid-cols-2">
           {services.map((service) => (
             <div key={service.id} className="rounded-xl bg-white p-6 shadow-sm dark:bg-slate-950">
               <h3 className="font-semibold text-slate-900 dark:text-white">{service.title}</h3>

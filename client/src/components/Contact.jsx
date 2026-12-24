@@ -1,8 +1,9 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { useForm } from 'react-hook-form'
 import axios from 'axios'
 
 const API_URL = import.meta.env.VITE_API_URL || '/api'
+const SLOW_NOTICE_MS = 4000
 
 export default function Contact() {
   const {
@@ -12,9 +13,17 @@ export default function Contact() {
     formState: { errors, isSubmitting },
   } = useForm()
   const [status, setStatus] = useState(null)
+  const [isSlow, setIsSlow] = useState(false)
+
+  // The free Render instance sleeps when idle and takes up to a minute to
+  // start, so wake it up on page load, before the visitor submits the form.
+  useEffect(() => {
+    axios.get(`${API_URL}/health`).catch(() => {})
+  }, [])
 
   const onSubmit = async (data) => {
     setStatus(null)
+    const slowTimer = setTimeout(() => setIsSlow(true), SLOW_NOTICE_MS)
     try {
       await axios.post(`${API_URL}/contact`, data)
       setStatus({ type: 'success', message: 'Mensaje enviado. ¡Gracias por escribir!' })
@@ -23,6 +32,9 @@ export default function Contact() {
       const message =
         error.response?.data?.message || 'No se pudo enviar el mensaje. Intenta de nuevo.'
       setStatus({ type: 'error', message })
+    } finally {
+      clearTimeout(slowTimer)
+      setIsSlow(false)
     }
   }
 
@@ -42,7 +54,10 @@ export default function Contact() {
             id="name"
             type="text"
             className="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-900 dark:text-white"
-            {...register('name', { required: 'El nombre es obligatorio', maxLength: 100 })}
+            {...register('name', {
+              required: 'El nombre es obligatorio',
+              maxLength: { value: 100, message: 'El nombre no puede superar los 100 caracteres' },
+            })}
           />
           {errors.name && <p className="mt-1 text-xs text-red-500">{errors.name.message}</p>}
         </div>
@@ -58,6 +73,7 @@ export default function Contact() {
             {...register('email', {
               required: 'El email es obligatorio',
               pattern: { value: /^\S+@\S+\.\S+$/, message: 'Email inválido' },
+              maxLength: { value: 200, message: 'El email no puede superar los 200 caracteres' },
             })}
           />
           {errors.email && <p className="mt-1 text-xs text-red-500">{errors.email.message}</p>}
@@ -71,7 +87,10 @@ export default function Contact() {
             id="message"
             rows={5}
             className="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-900 dark:text-white"
-            {...register('message', { required: 'El mensaje es obligatorio', maxLength: 2000 })}
+            {...register('message', {
+              required: 'El mensaje es obligatorio',
+              maxLength: { value: 2000, message: 'El mensaje no puede superar los 2000 caracteres' },
+            })}
           />
           {errors.message && <p className="mt-1 text-xs text-red-500">{errors.message.message}</p>}
         </div>
@@ -83,6 +102,12 @@ export default function Contact() {
         >
           {isSubmitting ? 'Enviando...' : 'Enviar mensaje'}
         </button>
+
+        {isSlow && (
+          <p role="status" className="text-sm text-slate-600 dark:text-slate-300">
+            El servidor está despertando. Puede tardar hasta un minuto, no cierres la página.
+          </p>
+        )}
 
         {status && (
           <p
